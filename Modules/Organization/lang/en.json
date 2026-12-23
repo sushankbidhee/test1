@@ -1,0 +1,15 @@
+{
+    "organization.module": "Organization",
+    "organization.departments": "Departments",
+    "organization.department": "Department",
+    "organization.create_department": "Add department",
+    "organization.edit_department": "Edit department",
+    "organization.code": "Code",
+    "organization.name": "Name",
+    "organization.name_ne": "Name (Nepali)",
+    "organization.parent": "Parent department",
+    "organization.status": "Status",
+    "organization.description": "Description",
+    "organization.errors.cycle": "A department cannot sit under itself or one of its own sub-departments.",
+    "organization.errors.has_children": "Move or delete the sub-departments first."
+}

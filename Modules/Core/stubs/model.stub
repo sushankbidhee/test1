@@ -1,0 +1,18 @@
+<?php
+
+namespace Modules\{{Module}}\Models;
+
+use Illuminate\Database\Eloquent\SoftDeletes;
+use Modules\Core\Models\BaseModel;
+
+class {{Model}} extends BaseModel
+{
+    use SoftDeletes;
+
+    protected $fillable = [{{fillable}}];
+
+    protected function casts(): array
+    {
+        return [{{casts}}];
+    }
+}

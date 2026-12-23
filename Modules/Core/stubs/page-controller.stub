@@ -1,0 +1,12 @@
+<?php
+
+namespace Modules\{{Module}}\Http\Controllers;
+
+use Modules\Core\Http\Controllers\BasePageController;
+
+class {{Model}}PageController extends BasePageController
+{
+    protected string $permission = '{{resource}}';
+
+    protected string $page = '{{Module}}::{{Models}}';
+}

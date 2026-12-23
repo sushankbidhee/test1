@@ -1,0 +1,12 @@
+<?php
+
+namespace Modules\{{Module}}\DTO;
+
+use Modules\Core\DTO\BaseDTO;
+
+final readonly class {{Model}}DTO extends BaseDTO
+{
+    public function __construct(
+{{properties}}
+    ) {}
+}

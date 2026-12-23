@@ -1,0 +1,15 @@
+{
+    "organization.module": "संगठन",
+    "organization.departments": "विभागहरू",
+    "organization.department": "विभाग",
+    "organization.create_department": "विभाग थप्नुहोस्",
+    "organization.edit_department": "विभाग सम्पादन",
+    "organization.code": "कोड",
+    "organization.name": "नाम",
+    "organization.name_ne": "नाम (नेपाली)",
+    "organization.parent": "माथिल्लो विभाग",
+    "organization.status": "स्थिति",
+    "organization.description": "विवरण",
+    "organization.errors.cycle": "विभागलाई आफ्नै वा आफ्नै उप-विभागमुनि राख्न मिल्दैन।",
+    "organization.errors.has_children": "पहिले उप-विभागहरू सार्नुहोस् वा हटाउनुहोस्।"
+}

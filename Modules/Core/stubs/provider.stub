@@ -1,0 +1,10 @@
+<?php
+
+namespace Modules\{{Module}}\Providers;
+
+use Modules\Core\Providers\BaseModuleServiceProvider;
+
+class {{Module}}ServiceProvider extends BaseModuleServiceProvider
+{
+    protected string $module = '{{Module}}';
+}

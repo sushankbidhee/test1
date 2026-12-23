@@ -1,0 +1,27 @@
+<?php
+
+namespace Modules\{{Module}}\Http\Controllers\Api;
+
+use Modules\Core\Http\Controllers\Api\BaseApiController;
+use Modules\Core\Services\BaseService;
+use Modules\{{Module}}\Http\Requests\{{Model}}Request;
+use Modules\{{Module}}\Services\{{Model}}Service;
+use Modules\{{Module}}\Transformers\{{Model}}Resource;
+
+class {{Model}}Controller extends BaseApiController
+{
+    protected string $permission = '{{resource}}';
+
+    protected string $modelName = '{{module}}.{{model}}';
+
+    protected string $resource = {{Model}}Resource::class;
+
+    protected string $request = {{Model}}Request::class;
+
+    public function __construct(private readonly {{Model}}Service ${{models}}) {}
+
+    protected function service(): BaseService
+    {
+        return $this->{{models}};
+    }
+}

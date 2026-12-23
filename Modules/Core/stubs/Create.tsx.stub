@@ -1,0 +1,12 @@
+import { ResourceForm } from '@core';
+import { {{models}}Fields } from '../../{{resource}}';
+
+export default function Create() {
+    return (
+        <ResourceForm
+            resource="{{resource}}"
+            title="{{module}}.create_{{model}}"
+            fields={ {{models}}Fields}
+        />
+    );
+}

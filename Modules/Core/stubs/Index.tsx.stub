@@ -1,0 +1,12 @@
+import { ResourceList } from '@core';
+import { {{models}}Columns, type {{Model}} } from '../../{{resource}}';
+
+export default function Index() {
+    return (
+        <ResourceList<{{Model}}>
+            resource="{{resource}}"
+            title="{{module}}.{{resource_key}}"
+            columns={ {{models}}Columns}
+        />
+    );
+}

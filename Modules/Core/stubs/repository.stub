@@ -1,0 +1,20 @@
+<?php
+
+namespace Modules\{{Module}}\Repositories;
+
+use Modules\Core\Repositories\BaseRepository;
+use Modules\{{Module}}\Models\{{Model}};
+
+class {{Model}}Repository extends BaseRepository
+{
+    protected array $searchable = [{{searchable}}];
+
+    protected array $filterable = [{{filterable}}];
+
+    protected array $sortable = [{{sortable}}];
+
+    public function model(): string
+    {
+        return {{Model}}::class;
+    }
+}

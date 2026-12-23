@@ -1,0 +1,13 @@
+import { ResourceForm } from '@core';
+import { {{models}}Fields } from '../../{{resource}}';
+
+export default function Edit({ id }: { id: string }) {
+    return (
+        <ResourceForm
+            resource="{{resource}}"
+            id={id}
+            title="{{module}}.edit_{{model}}"
+            fields={ {{models}}Fields}
+        />
+    );
+}

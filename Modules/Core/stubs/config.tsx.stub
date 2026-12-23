@@ -1,0 +1,13 @@
+import type { Column, Field, ResourceRecord } from '@core';
+
+export interface {{Model}} extends ResourceRecord {
+{{tsType}}
+}
+
+export const {{models}}Columns: Column<{{Model}}>[] = [
+{{tsColumns}}
+];
+
+export const {{models}}Fields: Field[] = [
+{{tsFields}}
+];

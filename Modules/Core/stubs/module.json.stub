@@ -1,0 +1,9 @@
+{
+    "name": "{{Module}}",
+    "alias": "{{module}}",
+    "description": "",
+    "keywords": [],
+    "priority": 10,
+    "providers": ["Modules\\{{Module}}\\Providers\\{{Module}}ServiceProvider"],
+    "files": []
+}
